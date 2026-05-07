@@ -8,6 +8,7 @@ import org.springframework.boot.web.servlet.support.SpringBootServletInitializer
 public class PetClinicApplication extends SpringBootServletInitializer {
 
 	public static void main(String[] args) {
+        int broken = ;
 		SpringApplication.run(PetClinicApplication.class, args);
 	}
 }
